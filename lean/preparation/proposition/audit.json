@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "素数阶循环群符合单群条件，平凡群被排除。",
+      "clause": "simple",
+      "conclusion": "忠实表示的定义域正是给定的整个单群。",
+      "definitions": "单群只有平凡正规子群和全群两个正规子群。",
+      "dependencies": "使用群论库的单群谓词，未额外要求非交换。",
+      "hypotheses": "单性是局部有限性之外另需满足的独立假设。",
+      "nonvacuity": "五次交错群的正规子群只有单位群和全群。",
+      "quantifiers": "任取任意宇宙层中的群，限制为非平凡单群。",
+      "scope_and_credit": "对应原题第一行的单性，没有增加无限性。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "空集生成单位子群，有限性条件自动成立。",
+      "clause": "local",
+      "conclusion": "此条件限制环境群，表示仍须同时作用于所有元素。",
+      "definitions": "子群闭包是包含给定集合的最小抽象子群。",
+      "dependencies": "集合有限性与闭包载体的有限类型谓词语义一致。",
+      "hypotheses": "只限制有限集生成的子群，无需给定生成元个数上界。",
+      "nonvacuity": "任意有限群中每个子群都是有限的，故包含有限单群。",
+      "quantifiers": "对每个子集全称量化，在有限条件下检验闭包。",
+      "scope_and_credit": "符合第一行局部有限的含义，未预置可数性。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "允许平凡子群，此时共同中心化子等于全群。",
+      "clause": "subgroup",
+      "conclusion": "有限子群只是见证，结论要求全群的忠实表示。",
+      "definitions": "子群类型本身携带乘法、单位和逆运算封闭性。",
+      "dependencies": "同一存在量词下的合取确保两个条件采用同一子群。",
+      "hypotheses": "要求该子群的载体有限，不强加循环或半单条件。",
+      "nonvacuity": "五次交错群中三循环生成的子群恰有三个元素。",
+      "quantifiers": "给定环境群之后存在一个满足两个条件的子群。",
+      "scope_and_credit": "原题跨行给出的有限子群并未要求它是正规子群。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "对循环子群，和生成元交换就和其全部幂交换。",
+      "clause": "centralizer",
+      "conclusion": "有限交可比各个元素的中心化子小，不能直接套用单元素定理。",
+      "definitions": "共同中心化子是该子群全部元素中心化子的交。",
+      "dependencies": "子群中心化子接受环境群的子集作为输入，强制转换正确。",
+      "hypotheses": "有限性施加在环境群中的共同中心化子载体上。",
+      "nonvacuity": "五次交错群内任何子群的中心化子至多六十元。",
+      "quantifiers": "存在的子群固定后需同时与其中每个元素交换。",
+      "scope_and_credit": "符合原题第二行，在综述第二点八问中以逆否形式出现。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "零维一般线性群平凡，不能容纳任何非平凡单群。",
+      "clause": "linear",
+      "conclusion": "同态为单射等价于核平凡，因此表示忠实。",
+      "definitions": "一般线性群是指定有限指标集上的可逆方阵群。",
+      "dependencies": "可取像矩阵条目生成的子域，基数至多为群基数与可数基数的较大者，故同宇宙足够。",
+      "hypotheses": "未限制域的特征，正维数允许所有非平凡群的忠实表示。",
+      "nonvacuity": "有限单群的左正则置换作用给出忠实的置换矩阵表示。",
+      "quantifiers": "在选定群和满足前提后，存在域、正整数维数与单射同态。",
+      "scope_and_credit": "保持第二行线性问题的正向断言，未把问题写成已证结论。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "e91dc4fe83e63343992934a7e47f1c5400c3cb090633ad54ab01c257483ba106",
+  "repository": "lean4human/L4H-20261217-142419-2F23-FiniteSubgroupCentralizerLinearity",
+  "reviewer_operation": "site-review-kiZqfvRrK_Y6BQSzca_YA2HjJ5vJOXoCRb6F_Se51SA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "原条目的唯一疑问由单性、局部有限性、有限子群及其共同中心化子的有限性四项假设和线性表示这一结论构成。五段分别核对，两个有限条件共享见证。结论保留域和正维数的存在性，未添加代数闭性或统一维数限制。",
+  "source_digest": "a34b3be7c9cbcb728b312ef7267e4baaedf005d3e724e1fc4e3cc4e4e4b87843",
+  "target_id": "proposition"
+}
